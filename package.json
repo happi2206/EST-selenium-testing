@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "chromedriver": "^141.0.3",
+    "selenium-webdriver": "^4.36.0"
+  }
+}
